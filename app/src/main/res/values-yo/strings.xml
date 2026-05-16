@@ -3,5 +3,11 @@
     <string name="app_name">Ishe Amurele Android</string>
     <string name="hello_message">Bawo ni, Eyin Aye</string>
     <string name="ButtonText">Ounte nimi</string>
+    <string name="login_hint">Oruko Iwole</string>
+    <string name="password_label">Oro Asiri</string>
+    <string name="login_label">Iwole</string>
+    <string name="switch_text">Kini eleyi n se?</string>
+    <string name="radio_text">Ounte Radio</string>
+    <string name="checkbox_text">Apoti Mosetan</string>
 </resources>
 
