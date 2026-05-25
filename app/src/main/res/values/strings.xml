@@ -8,5 +8,16 @@
     <string name="switch_text">What does this do?</string>
     <string name="radio_text">RadioButton</string>
     <string name="checkbox_text">CheckBox</string>
+    <string name="login_button">Login</string>
+    <string name="list_items_title">List Items Activity</string>
+    <string name="take_photo_desc">Take a photo</string>
+    <string name="switch_label">Toggle me</string>
+    <string name="checkbox_label">Finish activity</string>
+    <string name="switch_on">Switch is On</string>
+    <string name="switch_off">Switch is Off</string>
+    <string name="dialog_title">Finish?</string>
+    <string name="dialog_message">Do you want to finish this activity?</string>
+    <string name="ok">Yes</string>
+    <string name="cancel">No</string>
 </resources>
 

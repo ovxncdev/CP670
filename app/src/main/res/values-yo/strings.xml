@@ -9,5 +9,16 @@
     <string name="switch_text">Kini eleyi n se?</string>
     <string name="radio_text">Ounte Radio</string>
     <string name="checkbox_text">Apoti Mosetan</string>
+    <string name="login_button">Wole</string>
+    <string name="list_items_title">Akojo Awon Nkan</string>
+    <string name="take_photo_desc">Ya Aworan</string>
+    <string name="switch_label">Te mi</string>
+    <string name="checkbox_label">Pari Idanwo</string>
+    <string name="switch_on">Ounte Titan</string>
+    <string name="switch_off">Ounte Pipa</string>
+    <string name="dialog_title">Paari?</string>
+    <string name="dialog_message">N je o ti se tan?</string>
+    <string name="ok">Beeni</string>
+    <string name="cancel">Rara</string>
 </resources>
 

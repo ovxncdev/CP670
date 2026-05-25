@@ -1,43 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
-<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:layout_margin="2dp"
-    android:rowCount="2"
-    android:columnCount="2"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
     tools:context=".ListItemsActivity">
 
-
-    <RadioButton
-        android:layout_width="0dp"
+    <TextView
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_columnWeight="1"
-        android:layout_gravity="fill"
-        android:text="@string/radio_text" />
-
-    <CheckBox
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_columnWeight="1"
-        android:layout_gravity="fill"
-        android:text="@string/checkbox_text" />
-
-    <Switch
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_columnWeight="1"
-        android:layout_gravity="fill"
-        android:text="@string/switch_text" />
+        android:text="@string/list_items_title"
+        android:textSize="20sp"
+        android:layout_marginBottom="24dp" />
 
     <ImageButton
-        android:layout_width="0dp"
+        android:id="@+id/imageButton"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@android:drawable/ic_menu_camera"
+        android:scaleType="centerInside"
+        android:contentDescription="@string/take_photo_desc"
+        android:layout_marginBottom="24dp" />
+
+    <Switch
+        android:id="@+id/mySwitch"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_columnWeight="1"
-        android:layout_gravity="fill"
-        android:src="@android:drawable/ic_menu_camera" />
+        android:text="@string/switch_label"
+        android:textSize="18sp"
+        android:layout_marginBottom="24dp" />
 
+    <CheckBox
+        android:id="@+id/myCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/checkbox_label"
+        android:textSize="18sp" />
 
-</GridLayout>
+</LinearLayout>
