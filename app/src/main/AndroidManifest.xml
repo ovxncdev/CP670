@@ -20,6 +20,10 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AndroidAssignments">
 
+        <meta-data
+            android:name="android.support.PARENT_ACTIVITY"
+            android:value=".MainActivity" />
+
         <activity
             android:name=".LoginActivity"
             android:exported="true">
@@ -31,11 +35,23 @@
 
         <activity
             android:name=".MainActivity"
-            android:exported="false" />
+            android:exported="false"
+            android:parentActivityName=".LoginActivity" />
 
         <activity
             android:name=".ListItemsActivity"
-            android:exported="false" />
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ChatWindow"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".TestToolbar"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
 
     </application>
 

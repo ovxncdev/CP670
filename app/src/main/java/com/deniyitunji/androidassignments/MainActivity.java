@@ -15,7 +15,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
 
-    private static final String TAG = "MainActivity";
+    private static final String ACTIVITY_NAME = "MainActivity";
     private static final int REQUEST_CODE_LIST_ITEMS = 10;
 
     @Override
@@ -35,15 +35,28 @@ public class MainActivity extends AppCompatActivity {
             startActivityForResult(intent, REQUEST_CODE_LIST_ITEMS);
         });
 
-        Log.i(TAG, "inside onCreate");
+        Button startChatButton = findViewById(R.id.startChatButton);
+        startChatButton.setOnClickListener(v -> {
+            Log.i(ACTIVITY_NAME, "User clicked Start Chat");
+            Intent intent = new Intent(MainActivity.this, ChatWindow.class);
+            startActivity(intent);
+        });
+
+        Button testToolbarButton = findViewById(R.id.testToolbarButton);
+        testToolbarButton.setOnClickListener(v -> {
+            Log.i(ACTIVITY_NAME, "User clicked Test Toolbar");
+            Intent intent = new Intent(MainActivity.this, TestToolbar.class);
+            startActivity(intent);
+        });
+
+        Log.i(ACTIVITY_NAME, "inside onCreate");
     }
 
     @Override
     protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
         if (requestCode == REQUEST_CODE_LIST_ITEMS) {
-            Log.i(TAG, "Returned to MainActivity.onActivityResult");
-
+            Log.i(ACTIVITY_NAME, "Returned to MainActivity.onActivityResult");
             if (resultCode == RESULT_OK && data != null) {
                 String messagePassed = data.getStringExtra("Response");
                 if (messagePassed != null) {
@@ -55,33 +68,9 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    @Override
-    protected void onStart() {
-        super.onStart();
-        Log.i(TAG, "inside onStart");
-    }
-
-    @Override
-    protected void onResume() {
-        super.onResume();
-        Log.i(TAG, "inside onResume");
-    }
-
-    @Override
-    protected void onPause() {
-        super.onPause();
-        Log.i(TAG, "inside onPause");
-    }
-
-    @Override
-    protected void onStop() {
-        super.onStop();
-        Log.i(TAG, "inside onStop");
-    }
-
-    @Override
-    protected void onDestroy() {
-        super.onDestroy();
-        Log.i(TAG, "inside onDestroy");
-    }
+    @Override protected void onStart()   { super.onStart();   Log.i(ACTIVITY_NAME, "inside onStart"); }
+    @Override protected void onResume()  { super.onResume();  Log.i(ACTIVITY_NAME, "inside onResume"); }
+    @Override protected void onPause()   { super.onPause();   Log.i(ACTIVITY_NAME, "inside onPause"); }
+    @Override protected void onStop()    { super.onStop();    Log.i(ACTIVITY_NAME, "inside onStop"); }
+    @Override protected void onDestroy() { super.onDestroy(); Log.i(ACTIVITY_NAME, "inside onDestroy"); }
 }

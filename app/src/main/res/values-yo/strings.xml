@@ -20,5 +20,24 @@
     <string name="dialog_message">N je o ti se tan?</string>
     <string name="ok">Beeni</string>
     <string name="cancel">Rara</string>
+    <string name="start_chat">Bẹrẹ Iwiregbe</string>
+    <string name="send_button">Firanṣẹ</string>
+    <string name="chat_hint">Kọ ifiranṣẹ kan...</string>
+    <string name="outgoing_desc">Ifiranṣẹ ti njade</string>
+    <string name="incoming_desc">Ifiranṣẹ ti nwọle</string>
+    <string name="test_toolbar">Ṣayẹwo Òfin</string>
+    <string name="item_one">Aṣayan Kìíní</string>
+    <string name="item_two">Aṣayan Kejì</string>
+    <string name="item_three">Aṣayan Kẹta</string>
+    <string name="item_about">Nípa</string>
+    <string name="about_message">Ẹya 1.0, láti ọwọ́ Deniyi Tunji</string>
+    <string name="go_back_title">Ṣé o fẹ́ padà sẹ́yìn?</string>
+    <string name="yes">Bẹ́ẹ̀ni</string>
+    <string name="no">Rárá</string>
+    <string name="set_new_message_title">Ṣètò ifiranṣẹ tuntun</string>
+    <string name="new_message_hint">Ifiranṣẹ Tuntun</string>
+    <string name="fab_snackbar">A tẹ FAB!</string>
+    <string name="fab_desc">Bọtìní iṣẹ́ tó léfòó</string>
+    <string name="dialog_icon_desc">Àmì àpótí ìjíròrò</string>
 </resources>
 

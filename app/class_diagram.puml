@@ -1,0 +1,69 @@
+@startuml AndroidAssignments
+
+skinparam classAttributeIconSize 0
+skinparam classFontStyle bold
+
+class AppCompatActivity <<Android>>
+class ArrayAdapter <<Android>>
+
+class LoginActivity {
+  - TAG : String
+  - PREFS_NAME : String
+  - KEY_EMAIL : String
+  - emailField : EditText
+  - passwordField : EditText
+  + onCreate(Bundle) : void
+  - handleLogin() : void
+  + onStart() : void
+  + onResume() : void
+  + onPause() : void
+  + onStop() : void
+  + onDestroy() : void
+}
+
+class MainActivity {
+  - ACTIVITY_NAME : String
+  - REQUEST_CODE_LIST_ITEMS : int
+  + onCreate(Bundle) : void
+  + onActivityResult(int, int, Intent) : void
+  + onStart() : void
+  + onResume() : void
+  + onPause() : void
+  + onStop() : void
+  + onDestroy() : void
+}
+
+class ListItemsActivity {
+  + onCreate(Bundle) : void
+}
+
+class ChatWindow {
+  - ACTIVITY_NAME : String
+  - listView : ListView
+  - textInput : EditText
+  - sendButton : Button
+  - chatMessages : ArrayList<String>
+  - messageAdapter : ChatAdapter
+  + onCreate(Bundle) : void
+}
+
+class ChatAdapter {
+  + ChatAdapter(Context)
+  + getCount() : int
+  + getItem(int) : String
+  + getView(int, View, ViewGroup) : View
+}
+
+AppCompatActivity <|-- LoginActivity
+AppCompatActivity <|-- MainActivity
+AppCompatActivity <|-- ListItemsActivity
+AppCompatActivity <|-- ChatWindow
+ArrayAdapter <|-- ChatAdapter
+
+ChatWindow +-- ChatAdapter : inner class
+
+LoginActivity ..> MainActivity : startActivity
+MainActivity ..> ListItemsActivity : startActivityForResult
+MainActivity ..> ChatWindow : startActivity
+
+@enduml

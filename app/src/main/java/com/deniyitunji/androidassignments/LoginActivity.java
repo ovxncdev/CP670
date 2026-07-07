@@ -39,7 +39,7 @@ public class LoginActivity extends AppCompatActivity {
         passwordField = findViewById(R.id.loginPassword);
         Button loginButton = findViewById(R.id.loginButton);
 
-        // Read the saved email from SharedPreferences and pre-fill the field
+        // Pre-fill email from SharedPreferences
         SharedPreferences prefs = getSharedPreferences(PREFS_NAME, MODE_PRIVATE);
         String savedEmail = prefs.getString(KEY_EMAIL, "email@domain.com");
         emailField.setText(savedEmail);
@@ -53,56 +53,28 @@ public class LoginActivity extends AppCompatActivity {
         String email = emailField.getText().toString().trim();
         String password = passwordField.getText().toString();
 
-        // Validate empty password
         if (password.isEmpty()) {
             Toast.makeText(this, "Password cannot be empty", Toast.LENGTH_SHORT).show();
             return;
         }
 
-        // Validate email format
         if (email.isEmpty() || !Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
             Toast.makeText(this, "Please enter a valid email address", Toast.LENGTH_SHORT).show();
             return;
         }
 
-        // Save email to SharedPreferences
         SharedPreferences prefs = getSharedPreferences(PREFS_NAME, MODE_PRIVATE);
         SharedPreferences.Editor editor = prefs.edit();
         editor.putString(KEY_EMAIL, email);
-        editor.commit();   // assignment specifically says: "Don't forget to commit"
+        editor.commit();
 
-        // Launch MainActivity
         Intent intent = new Intent(LoginActivity.this, MainActivity.class);
         startActivity(intent);
     }
 
-    @Override
-    protected void onStart() {
-        super.onStart();
-        Log.i(TAG, "inside onStart");
-    }
-
-    @Override
-    protected void onResume() {
-        super.onResume();
-        Log.i(TAG, "inside onResume");
-    }
-
-    @Override
-    protected void onPause() {
-        super.onPause();
-        Log.i(TAG, "inside onPause");
-    }
-
-    @Override
-    protected void onStop() {
-        super.onStop();
-        Log.i(TAG, "inside onStop");
-    }
-
-    @Override
-    protected void onDestroy() {
-        super.onDestroy();
-        Log.i(TAG, "inside onDestroy");
-    }
+    @Override protected void onStart()   { super.onStart();   Log.i(TAG, "inside onStart"); }
+    @Override protected void onResume()  { super.onResume();  Log.i(TAG, "inside onResume"); }
+    @Override protected void onPause()   { super.onPause();   Log.i(TAG, "inside onPause"); }
+    @Override protected void onStop()    { super.onStop();    Log.i(TAG, "inside onStop"); }
+    @Override protected void onDestroy() { super.onDestroy(); Log.i(TAG, "inside onDestroy"); }
 }
