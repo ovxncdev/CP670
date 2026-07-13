@@ -39,5 +39,8 @@
     <string name="fab_snackbar">A tẹ FAB!</string>
     <string name="fab_desc">Bọtìní iṣẹ́ tó léfòó</string>
     <string name="dialog_icon_desc">Àmì àpótí ìjíròrò</string>
+    <string name="weather_forecast">Aṣotele Oju-ọjọ</string>
+    <string name="select_city_label">Yan ilu Kanada kan:</string>
+    <string name="weather_icon_desc">Aworan oju-ọjọ</string>
 </resources>
 

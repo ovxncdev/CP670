@@ -38,5 +38,8 @@
     <string name="fab_snackbar">FAB clicked!</string>
     <string name="fab_desc">Floating action button</string>
     <string name="dialog_icon_desc">Dialog icon</string>
+    <string name="weather_forecast">Weather Forecast</string>
+    <string name="select_city_label">Select a Canadian city:</string>
+    <string name="weather_icon_desc">Weather icon</string>
 </resources>
 
