@@ -41,5 +41,7 @@
     <string name="weather_forecast">Weather Forecast</string>
     <string name="select_city_label">Select a Canadian city:</string>
     <string name="weather_icon_desc">Weather icon</string>
+    <string name="delete_message">Delete this message</string>
+
 </resources>
 

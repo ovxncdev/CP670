@@ -42,5 +42,6 @@
     <string name="weather_forecast">Aṣotele Oju-ọjọ</string>
     <string name="select_city_label">Yan ilu Kanada kan:</string>
     <string name="weather_icon_desc">Aworan oju-ọjọ</string>
+      <string name="delete_message">Pa ifiranṣẹ yii jẹ</string>
 </resources>
 

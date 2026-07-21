@@ -7,7 +7,6 @@ import android.util.Log;
 
 public class ChatDatabaseHelper extends SQLiteOpenHelper {
 
-    // All required constants as static final
     public static final String ACTIVITY_NAME = "ChatDatabaseHelper";
     public static final String DATABASE_NAME = "Messages.db";
     public static final int VERSION_NUM = 1;
